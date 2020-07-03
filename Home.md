@@ -1,5 +1,5 @@
 ### Solution architecture:
-![Solution architecture](https://user-images.githubusercontent.com/47218766/86126917-8d176d80-baf8-11ea-8bf4-9a7e3d839320.png)
+![Solution architecture](https://user-images.githubusercontent.com/47218766/86491137-5608bc80-bd83-11ea-833c-e30b5a3a8860.png)
 
 ### Stars:
-![Stars](https://user-images.githubusercontent.com/47218766/86126924-90125e00-baf8-11ea-97d8-7ffc58d27894.png)
+![Stars](https://user-images.githubusercontent.com/47218766/86491136-55702600-bd83-11ea-8724-3bc18c073e6c.png)
