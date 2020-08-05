@@ -18,4 +18,4 @@
 
 **Stars** - infrastructure projects.  
 
-![Stars](https://user-images.githubusercontent.com/47218766/87048806-a06fba80-c215-11ea-89f9-3ff1c7bdea6e.png)
+![Stars](https://user-images.githubusercontent.com/47218766/89398487-9f557e80-d72a-11ea-9961-f5450994e101.png)
